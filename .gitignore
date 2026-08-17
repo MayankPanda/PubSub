@@ -1,0 +1,13 @@
+/build/
+/*.o
+/perf.data
+/perf.data.old
+/src/server
+
+# Editor and platform files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
